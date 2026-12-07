@@ -1,0 +1,28 @@
+/node_modules/
+/out/
+/dist/
+*.log
+.env
+.DS_Store
+.vscode/
+.idea/
+/cache/
+/data/
+/docs/
+*.tsbuildinfo
+# 本地环境覆盖（保留 .env.example 模板）
+.env.local
+.env.*.local
+# Windows 资源管理器生成
+Thumbs.db
+desktop.ini
+# 代码签名证书 / 私钥（一旦启用签名绝不能进仓库）
+*.pfx
+*.p12
+*.key
+*.pem
+# 备份压缩包（默认导出到系统文档目录，防止误放项目根被提交）
+*.zip
+# 编辑器临时文件
+*.tmp
+*.swp
