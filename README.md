@@ -17,7 +17,10 @@
 
 ## 快速开始
 
-从 [Releases](https://github.com/cgl13133491149/bbsound/releases) 下载 `BBSound-Setup-1.0.0.exe` 安装即可（Windows x64）。
+从 [Releases](https://github.com/cgl13133491149/bbsound/releases) 下载，两种版本任选（Windows x64）：
+
+- **安装版**：`BBSound-Setup-1.0.0.exe`，双击安装，可创建桌面与开始菜单快捷方式。
+- **绿色版（免安装）**：解压 `BBSound-1.0.0-portable.zip`，双击 `BBSound.exe` 即可运行，无需安装、不写注册表；数据存于程序目录下的 `data/` 与 `cache/`，可直接拷贝整个目录迁移。
 
 从源码运行：
 
@@ -31,6 +34,15 @@ npm run dist:win  # 打包 Windows 安装包
 ## 技术栈
 
 Electron 30 · React 18 · TypeScript · electron-vite · zustand · better-sqlite3 · electron-store
+
+## 问题与讨论
+
+使用中遇到问题、有功能建议或想交流，欢迎通过以下方式参与：
+
+- [提交 Issue](https://github.com/cgl13133491149/bbsound/issues) — 报告 Bug、提出需求
+- [Discussions](https://github.com/cgl13133491149/bbsound/discussions) — 提问与讨论
+
+提交问题时建议附上系统版本、操作步骤和截图，便于快速定位。
 
 ## 许可证
 
